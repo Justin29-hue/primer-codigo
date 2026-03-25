@@ -21,13 +21,191 @@ h1 {
     margin: 10px;
     width: 160px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    transition: transform 0.2s;
+    transition: all 0.3s ease;
+    animation: float 3s ease-in-out infinite;
 }
 
 .card:hover {
     transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #ffffff, #f0f8ff);
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
 }
 
 img {
     width: 100px;
+}
+
+.pikachu-greeting {
+    text-align: center;
+    margin: 20px;
+}
+
+.pikachu-greeting img {
+    width: 150px;
+    animation: wave 2s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-15deg); }
+    50% { transform: rotate(0deg); }
+    75% { transform: rotate(15deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.pikachu-greeting p {
+    font-size: 24px;
+    color: #ff1c1c;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.pikachu-css {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+.body {
+    position: absolute;
+    width: 120px;
+    height: 100px;
+    background: #ffcc00;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    top: 50px;
+    left: 40px;
+}
+
+.ear {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 30px solid #000;
+    top: 20px;
+}
+
+.ear.left {
+    left: 50px;
+}
+
+.ear.right {
+    right: 50px;
+}
+
+.eye {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #000;
+    border-radius: 50%;
+    top: 70px;
+}
+
+.eye.left {
+    left: 60px;
+}
+
+.eye.right {
+    right: 60px;
+}
+
+.cheek {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #ff0000;
+    border-radius: 50%;
+    top: 85px;
+}
+
+.cheek.left {
+    left: 45px;
+}
+
+.cheek.right {
+    right: 45px;
+}
+
+.mouth {
+    position: absolute;
+    width: 30px;
+    height: 15px;
+    border: 3px solid #000;
+    border-top: none;
+    border-radius: 0 0 50% 50%;
+    top: 95px;
+    left: 85px;
+}
+
+.nose {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 10px solid #000;
+    top: 80px;
+    left: 97px;
+}
+
+.circulo {
+    width: 100px; /* Ajusta el tamaño */
+    height: 100px; /* Igual que width para círculo */
+    border: 5px solid black; /* Contorno negro, ajusta grosor */
+    border-radius: 50%; /* Hace el borde redondo */
+    background-color: white; /* O el color que prefieras */
+    position: absolute;
+    
+}
+
+.semicirculo {
+    width: 100px;
+    height: 50px;
+    background: red;
+    border-radius: 50px 50px 0 0;
+    margin: 0 auto 0 auto;
+    position: absolute;
+    z-index: 1;
+    right: 837px;
+    top: 830px;
+}
+
+.linea {
+    width: 105px;
+    height: 5px;
+    background: black;
+    margin: 10px auto;
+    position: absolute;
+    z-index: 2;
+    top: 869px;
+
+}
+
+.circulito {
+ width: 20px; /* Tamaño pequeño */
+    height: 20px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    position: absolute;
 }
